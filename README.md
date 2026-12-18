@@ -18,17 +18,30 @@ Run the grading script to check your code by entering the following command in t
 bash grade_workshop.sh
 ```
 
-After completing the exercises please run the following commands in the terminal.
+---
 
-These lines will save your code in three stages:
- - modified files are staged to specify which changes will be commited;
- - staged changes are committed to the local git code repository (on the CodeSpace machine)
- - changes are pushed to the remote master copy of the code repository on GitHub website
+### Saving work permanently to GitHub
 
-```sh
-git add .
-git commit -m "finished exercises"
-git push
+As you work through the tasks, and at the end of the session, remember to save your files from Codespaces (where they exist in your temporary workspace) to GitHub, using the command below in the lower terminal panel:
+
+```
+git_helper --commit
 ```
 
-It is a good habit to commit and push your files everytime you have made a significant change. In this case you can change the commit message, e.g. `git commit -m "completed workshop2_part1.py"`.
+
+### Downloading your work
+
+Once you have committed your work to GitHub, you will be able to access it there. However you can also download your work if you want to keep a copy on your computer. 
+
+To do this in the terminal run the following command to build a zip of the work you completed in the workshop:
+
+```
+git_helper --zip
+```
+
+This commits your work and creates a zip file of your work. You will see it in the file panel.
+
+You can then right click on the zip file to download a copy to your computer.
+
+
+
