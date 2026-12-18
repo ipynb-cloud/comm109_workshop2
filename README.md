@@ -15,7 +15,7 @@ The expected outputs of each code file can be found in the `ref_output` folder.
 Run the grading script to check your code by entering the following command in the terminal.
 
 ```sh
-bash grade_workshop.sh
+bash check_workshop.sh
 ```
 
 ---
